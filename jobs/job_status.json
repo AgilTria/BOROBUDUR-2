@@ -1,0 +1,22 @@
+{
+  "status": "done",
+  "message": "Training finished",
+  "job_id": "f6a96bfe-b28b-467a-b2ff-80de6b33862c",
+  "updated_at": 1767020511.7430935,
+  "metrics": {
+    "test_mse_scaled": 0.005881431046873331,
+    "test_mae_scaled": 0.050252657383680344,
+    "mae": 35316.25390625,
+    "rmse": 53896.0859375,
+    "mape": 22.488486766815186,
+    "smape": 28.026670217514038,
+    "train_rows": 48.0,
+    "test_rows": 24.0,
+    "window": 12.0,
+    "n_rows": 72.0
+  },
+  "latest_prediction": {
+    "predicted_total_visitor_next_month": 92426.921875,
+    "last_date_in_data": "2023-12-01"
+  }
+}
